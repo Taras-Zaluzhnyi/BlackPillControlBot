@@ -1,0 +1,33 @@
+# ── Python ──────────────────────────────
+.env
+venv/
+__pycache__/
+*.pyc
+log.csv
+
+# ── STM32CubeIDE / GCC ──────────────────
+firmware/Debug/
+firmware/Release/
+firmware/build/
+firmware/Drivers/
+*.o
+*.d
+*.su
+*.elf
+*.bin
+*.hex
+*.map
+*.list
+*.lsh
+
+# ── IDE ──────────────────────────────────
+.settings/
+*.launch
+.vscode/
+
+# ── ОS ───────────────────────────────────
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.bak
+*~
