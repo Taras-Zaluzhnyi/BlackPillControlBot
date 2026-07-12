@@ -1,9 +1,9 @@
 # BlackPillControlBot
 
-!\[Status](https://img.shields.io/badge/status-completed-green)
-!\[Python](https://img.shields.io/badge/python-3.13-blue)
-!\[Platform](https://img.shields.io/badge/platform-STM32F411-orange)
-!\[License](https://img.shields.io/badge/license-MIT-lightgrey)
+![Status](https://img.shields.io/badge/status-completed-green)
+![Python](https://img.shields.io/badge/python-3.13-blue)
+![Platform](https://img.shields.io/badge/platform-STM32F411-orange)
+![License](https://img.shields.io/badge/license-MIT-lightgrey)
 
 A Telegram bot that controls an STM32F411 microcontroller over UART. Send `/led_on` from your phone — the LED toggles on the board. Responses are logged to CSV.
 
