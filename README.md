@@ -51,7 +51,9 @@ BlackPillBot/
 ├── serial_link.py   # Serial port open/send/read/close + async wrappers
 ├── logger.py        # CSV event logging
 ├── test_serial.py   # Manual serial test without the bot
-├── main.c           # STM32 firmware (register-level C)
+├── firmware/        # STM32CubeIDE project (register-level C)
+│   ├── Core/Src/main.c   # Main firmware logic
+│   └── BlackPillBot.ioc  # CubeMX config (regenerates Drivers/)
 ├── requirements.txt
 ├── .env.example
 └── .gitignore
